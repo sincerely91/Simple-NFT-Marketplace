@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fantastic NFT Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/ethers@7.7.1/dist/ethers.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">NFT Marketplace</div>
+    <div class="nav-buttons">
+      <button id="connectWallet">Connect Wallet</button>
+      <button id="toggleTheme">🌙</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Discover, Mint, & Collect NFTs</h1>
+    <p>Your ultimate NFT marketplace experience</p>
+  </section>
+
+  <!-- Mint Section -->
+  <section class="mint-section">
+    <h2>Mint Your NFT</h2>
+    <input type="text" id="recipient" placeholder="Recipient address" />
+    <button id="mintNFT">Mint NFT</button>
+    <p id="status"></p>
+  </section>
+
+  <!-- Marketplace Section -->
+  <section class="marketplace">
+    <h2>Featured NFTs</h2>
+
+    <div class="scroll-controls">
+      <button id="scrollLeft">⟵</button>
+      <button id="scrollRight">⟶</button>
+    </div>
+
+    <div id="nftList" class="nft-list"></div>
+  </section>
+
+  <!-- NFT Modal -->
+  <div id="nftModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <img id="modalImg" />
+      <h3 id="modalTitle"></h3>
+      <p id="modalPrice"></p>
+      <button id="buyNFT" class="buy-btn">Buy NFT</button>
+    </div>
+  </div>
+
+
+  <footer>
+    <p>&copy; 2026 NFT Marketplace. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
